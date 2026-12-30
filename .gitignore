@@ -1,5 +1,5 @@
 
-# OS-generated files
+# Operating system files
 .DS_Store
 Thumbs.db
 Desktop.ini
@@ -11,7 +11,7 @@ Desktop.ini
 *.swo
 *~
 
-# Environment and secret files
+# Local environment and secrets
 .env
 .env.*
 !.env.example
@@ -22,13 +22,8 @@ Desktop.ini
 *.tmp
 *.temp
 
-# Build output and dependencies
+# Common generated files
 node_modules/
 dist/
 build/
 .cache/
-
-# Optional archive files
-*.zip
-*.tar
-*.tar.gz
